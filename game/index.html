@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Garuda Kickoff — Sepak Bola 5v5</title>
+<link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+<div id="stage">
+  <canvas id="game" width="960" height="600" aria-label="Garuda Kickoff: pertandingan sepak bola 5 lawan 5"></canvas>
+
+  <header id="scoreboard">
+    <div class="team home"><span class="dot red"></span><span class="name">GARUDA MERAH</span></div>
+    <div class="score"><span id="score-home">0</span><span class="dash">-</span><span id="score-away">0</span></div>
+    <div class="team away"><span class="name">KOMODO BIRU</span><span class="dot blue"></span></div>
+    <div class="clock"><span id="clock">00:00</span><span id="half">BABAK 1</span></div>
+  </header>
+
+  <div id="banner" class="hidden"><span id="banner-text">GOOOL!</span></div>
+
+  <div id="menu" class="overlay">
+    <h1>GARUDA KICKOFF</h1>
+    <p class="tagline">Garuda Merah vs Komodo Biru &mdash; 5 lawan 5, 2 menit penuh aksi</p>
+    <div class="howto">
+      <p><b>WASD / Panah</b> &mdash; gerakkan pemain (lingkaran putih)</p>
+      <p><b>Spasi</b> &mdash; umpan &middot; dekat gawang lawan jadi tembakan</p>
+      <p><b>Klik mouse</b> &mdash; umpan / tembak ke arah klik</p>
+      <p><b>Shift</b> &mdash; sprint (menguras stamina)</p>
+    </div>
+    <button id="start-btn" type="button">MULAI PERTANDINGAN</button>
+    <p class="hint">Tekan Spasi atau klik tombol untuk mulai</p>
+  </div>
+
+  <div id="fulltime" class="overlay hidden">
+    <h1>FULL-TIME</h1>
+    <p id="result-line" class="result">Garuda Merah 0 - 0 Komodo Biru</p>
+    <p id="verdict" class="verdict"></p>
+    <div id="stats" class="stats"></div>
+    <button id="again-btn" type="button">MAIN LAGI</button>
+    <p class="hint">Tekan Enter untuk main lagi</p>
+  </div>
+
+  <footer id="hud">
+    <div class="stamina"><span>STAMINA</span><div class="bar"><div id="stamina-fill"></div></div></div>
+    <div class="controls-hint">WASD gerak &middot; Spasi umpan/tembak &middot; Klik arah &middot; Shift sprint &middot; P jeda</div>
+  </footer>
+
+  <p id="status" role="status" aria-live="polite"></p>
+</div>
+<script type="module" src="./js/main.js"></script>
+</body>
+</html>
